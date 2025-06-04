@@ -1,4 +1,4 @@
-# PayTrace Plugin - Endpoint Documentation
+# PayTrace Plugin - API Documentation
 
 This document describes the external PayTrace API endpoints that the PayTrace Plugin for Shopware 6 interacts with. These endpoints are used internally by the plugin to tokenize payments, process transactions, manage vaulted credit cards, and handle ACH (eCheck) payments.
 
